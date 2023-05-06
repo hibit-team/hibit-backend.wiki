@@ -1,4 +1,7 @@
-## Hibit
+# Hibit
+
+<img width="1000" alt="Hibit_profile" src="https://user-images.githubusercontent.com/83820185/236626401-ac0c26ad-6f78-48ec-8cc9-b43e2650c4f4.png">
+
 
 ## 히빗🎨 팀원 소개
 
