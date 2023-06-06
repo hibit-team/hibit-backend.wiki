@@ -1,7 +1,7 @@
 # [Home](https://github.com/hibit-team/hibit-backend/wiki)
 
-* [히빗🎨 팀원 소개](https://github.com/hibit-team/hibit-backend/wiki#히빗🎨-팀원-소개)
-* [히빗🎨 기술 블로그](https://hibit.tistory.com/)
+* [Hibit 팀원 소개](https://github.com/hibit-team/hibit-backend/wiki#히빗🎨-팀원-소개)
+* [Hibit 기술 블로그](https://hibit-team.github.io/)
 
 # 팀 컨벤션
 
