@@ -1,7 +1,8 @@
 <p align="middle">
   <img width="200" alt="Hibit_profile" src="https://github.com/hibit-team/hibit-backend/assets/83820185/108ec6a9-9456-4e6d-b17a-ad0b6fe0d04e">
 </p>
-<p align="middle">전시회 메이트를 찾기 어려운 사람들이 나와 잘 맞는 사람을 쉽고 편리하게 만날 수 있는 연결점을 제공하는 서비스 히빗입니다.😌</p>
+<p align="middle">전시회 메이트를 찾기 어려운 사람들이 나와 잘 맞는 사람을</p>
+<p align="middle"> 쉽고 편리하게 만날 수 있는 연결점을 제공하는 서비스입니다.😌</p>
 
 ## 프로젝트 소개
 
