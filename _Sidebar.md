@@ -2,16 +2,16 @@
 
 * [Hibit 기술 블로그](https://hibit-team.github.io/), [기술 블로그 Github 주소](https://github.com/hibit-team/hibit-team.github.io)
 
-## 팀 컨벤션
+## 팀 컨벤션 기록
 
 * [Git-flow 전략](https://github.com/hibit-team/hibit-backend/wiki/Git-flow)
 * [Issue 작성 가이드](https://github.com/hibit-team/hibit-backend/wiki/Issue-template)
 * [PR 작성 가이드](https://github.com/hibit-team/hibit-backend/wiki/PR-template)
 * [백엔드 코드 컨벤션](https://github.com/hibit-team/hibit-backend/wiki/BE-Code-Convention)
-* [프론트엔드 코드 컨벤션]()
+* 프론트엔드 코드 컨벤션
 
 
-## 스프린트
+## 스프린트 기록
 
 * [스프린트 1](https://github.com/hibit-team/hibit-backend/wiki/Sprint-1)
 * [스프린트 2](https://github.com/hibit-team/hibit-backend/wiki/Sprint-2)
