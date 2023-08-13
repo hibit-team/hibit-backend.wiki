@@ -1,5 +1,11 @@
 # 주간 회의 기록
 
+> Hibit은 지난 2022년 하반기에 [큐시즘(Kusitms)](https://www.instagram.com/kusitms_official/)에 1차 MVP 만들었습니다.
+> 
+> 하지만, 올해 2023년 팀 구성원들이 모여 4월에 2차로 **이전보다 더 개선된 버전으로 `런칭`을 목표**로 프로젝트를 시작하게 되었습니다.
+> <br/>
+> 아래의 회의는 2차 프로젝트 시작 이후에 만든 것입니다.
+
 * [[전체 회의] 7차 회의](https://github.com/hibit-team/hibit-backend/wiki/Weekly-meeting-7)
 * [[전체 회의] 8차 회의](https://github.com/hibit-team/hibit-backend/wiki/Weekly-meeting-8)
 * [[전체 회의] 9차 회의](https://github.com/hibit-team/hibit-backend/wiki/Weekly-meeting-9)
