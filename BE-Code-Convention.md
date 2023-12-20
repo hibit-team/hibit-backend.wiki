@@ -5,6 +5,8 @@
 * 메서드가 **한가지 일**만 담당하도록 구현한다.
 * 패키지명은 **단수**로 한다.
 * DTO는 매개변수가 3개 이상일 경우 생성한다.
+  - DTO 이름은 REST의 CRUD operation과 같게 한다. (Create, Read, Update, Delete)
+  - ex) 게시글 등록에 관한 DTO -> `PostCreateRequest` / 게시글 수정에 관한 DTO -> `PostUpdateRequest`
 * getter/setter 없이 구현한다.
   - 핵심 로직을 구현하는 도메인 객체에 getter/setter를 쓰지 않고 구현한다.
   - 단, DTO는 허용한다. 
