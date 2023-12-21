@@ -6,6 +6,7 @@
 - [PR 작성 가이드](https://github.com/hibit-team/hibit-backend/wiki/PR-template)
 - [백엔드 코드 컨벤션](https://github.com/hibit-team/hibit-backend/wiki/BE-Code-Convention)
   - [객체 및 메서드 생성 규칙](https://github.com/hibit-team/hibit-backend/wiki/객체‐및‐메서드‐생성‐규칙)
+  - [REST API 규칙](https://github.com/hibit-team/hibit-backend/wiki/REST-API)
 ## [스프린트 기록](https://github.com/hibit-team/hibit-backend/wiki/sprint-log)
 - [스프린트 1](https://github.com/hibit-team/hibit-backend/wiki/Sprint-1)
 - [스프린트 2](https://github.com/hibit-team/hibit-backend/wiki/Sprint-2)
