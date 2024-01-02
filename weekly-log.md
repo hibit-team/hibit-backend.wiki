@@ -1,5 +1,7 @@
 # 주간 회의 기록
 
+노션으로 확인하고 싶다면 이 [링크](https://mellow-bard-bc8.notion.site/external-a9bd65bd8ef44c7d9180aa5930fa7834?pvs=4) 를 클릭해주세요!
+
 > Hibit은 지난 2022년 하반기에 [큐시즘(Kusitms)](https://www.instagram.com/kusitms_official/)에 1차 MVP 만들었습니다.
 > 
 > 하지만, 올해 2023년 팀 구성원들이 모여 4월에 2차로 **이전보다 더 개선된 버전으로 `런칭`을 목표**로 프로젝트를 시작하게 되었습니다.
